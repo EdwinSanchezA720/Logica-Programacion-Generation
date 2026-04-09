@@ -1,0 +1,35 @@
+body{
+    background-color: black;
+}
+h1{
+    color: black;
+}
+h2{
+    color: black;
+}
+
+p{
+    color: aliceblue;
+}
+
+#encabezado{
+    text-align: center;
+    padding: 1.5rem;
+    background-color:greenyellow;
+    border-radius: 1.5rem;
+
+}
+
+#datos{
+    text-align: right;
+}
+.contenido{
+    text-align: center;
+    padding: 1.5rem;
+    background-color:grey;
+    border-radius: 1.5rem;
+}
+#btn1{
+    border-radius: 5px;
+    color: blueviolet;
+}
