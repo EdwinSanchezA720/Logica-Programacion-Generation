@@ -9,7 +9,7 @@
 
 ---
 
-## 📝 Breve Descripción
+## 📝 Descripción
 
 Aplicación web interactiva que solicita al usuario ingresar **3 números** y realiza las siguientes operaciones:
 
